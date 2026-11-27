@@ -1,0 +1,5 @@
+# Mobile: these four stay on screen; everything else lives in the Menu.
+- { title: "Veterans and Families", short: "Veterans", url: "/veterans-and-families/" }
+- { title: "KLIT News", short: "KLIT News", url: "/klit-news/" }
+- { title: "Partner With Us", short: "Partner", url: "/partner/" }
+- { title: "Crisis Help", short: "Crisis Help", url: "/resources/", crisis: true }

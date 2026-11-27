@@ -1,0 +1,19 @@
+<header class="site-header">
+  <div class="container header-row">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="ARK Mental Wellness Center, home">
+      {% include logo.svg %}
+      <span class="brand-text"><span class="brand-name">ARK</span><span class="brand-sub">Mental Wellness Center</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span>
+    </button>
+  </div>
+  <nav class="quicknav" aria-label="Quick links">
+    <ul class="container">
+      {% for item in site.data.quicknav %}
+      <li><a href="{{ item.url | relative_url }}"{% if item.crisis %} class="is-crisis"{% endif %}{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.short }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+  {% include nav.html %}
+</header>

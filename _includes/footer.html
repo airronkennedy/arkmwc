@@ -1,0 +1,37 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">ARK Mental Wellness Center</p>
+        <p class="footer-tag"><em>Where the Water Meets the Stone.</em></p>
+        <p>Eugene, Oregon<br>Established 2016 · Rebranded 2025</p>
+        <p>From individual healing to collective human wellness.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="{{ '/about/' | relative_url }}">About ARK</a></li>
+          <li><a href="{{ '/founder/' | relative_url }}">Meet the Founder</a></li>
+          <li><a href="{{ '/klit-news/' | relative_url }}">KLIT News</a></li>
+          <li><a href="{{ '/partner/' | relative_url }}">Partner With Us</a></li>
+          <li><a href="{{ '/resources/' | relative_url }}">Resources and Crisis Help</a></li>
+          <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+          <li><a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="footer-h">Follow</p>
+        <ul class="footer-links">
+          {% if site.social.instagram != "" %}<li><a href="{{ site.social.instagram }}" rel="noopener">Instagram</a></li>{% endif %}
+          {% if site.social.youtube != "" %}<li><a href="{{ site.social.youtube }}" rel="noopener">YouTube</a></li>{% endif %}
+          {% if site.social.threads != "" %}<li><a href="{{ site.social.threads }}" rel="noopener">Threads</a></li>{% endif %}
+          {% if site.social.substack != "" %}<li><a href="{{ site.social.substack }}" rel="noopener">Substack</a></li>{% endif %}
+          {% if site.social.tiktok != "" %}<li><a href="{{ site.social.tiktok }}" rel="noopener">TikTok</a></li>{% endif %}
+          {% if site.social.amazon != "" %}<li><a href="{{ site.social.amazon }}" rel="noopener">Amazon Storefront</a></li>{% endif %}
+          <li><a href="{{ '/klit-news/feed.xml' | relative_url }}">KLIT News RSS</a></li>
+        </ul>
+      </div>
+    </div>
+    {% include disclaimer.html %}
+    <p class="copyright">© {{ site.time | date: "%Y" }} ARK Mental Wellness Center. All rights reserved.</p>
+  </div>
+</footer>

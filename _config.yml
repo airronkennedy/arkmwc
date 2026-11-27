@@ -1,0 +1,70 @@
+# ARK Mental Wellness Center — arkmwc.com
+title: ARK Mental Wellness Center
+tagline: Where the Water Meets the Stone.
+description: >-
+  ARK Mental Wellness Center is an independent, community-level initiative in
+  Eugene, Oregon for individual, family, community, and global wellness through
+  social work, advocacy, education, research, and creative work.
+lang: en-US
+locale: en_US
+
+# PREVIEW (project site): https://airronkennedy.github.io/arkmwc/
+url: "https://airronkennedy.github.io"
+baseurl: "/arkmwc"
+# CUSTOM DOMAIN: once arkmwc.com DNS points at GitHub Pages, change to:
+#   url: "https://arkmwc.com"
+#   baseurl: ""
+# and add a CNAME file containing: arkmwc.com   (see README.md)
+
+author:
+  name: Anthony Ross Kennedy
+  url: "https://arkmwc.com"
+
+# --- Contact + forms -------------------------------------------------------
+# TODO: Anthony to confirm a public contact email. Leave blank until confirmed;
+# pages show a placeholder note while blank.
+contact_email: ""
+# TODO: Create a free Formspree form (https://formspree.io) and paste the form ID
+# here (the part after /f/). Until set, forms show a notice and do not submit.
+formspree_id: ""
+
+social:
+  instagram: "https://instagram.com/cptarkennedy"
+  # TODO: add confirmed links (YouTube, Threads, Substack, TikTok, Amazon storefront)
+  youtube: ""
+  threads: ""
+  substack: ""
+  tiktok: ""
+  amazon: ""
+
+# Default social share image
+image: /assets/img/og-image.jpg
+
+timezone: America/Los_Angeles
+markdown: kramdown
+permalink: /klit-news/:year/:month/:title/
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+feed:
+  path: klit-news/feed.xml
+
+defaults:
+  - scope: { path: "", type: posts }
+    values:
+      layout: post
+      author: Anthony Ross Kennedy
+  - scope: { path: "" }
+    values:
+      layout: page
+
+exclude:
+  - README.md
+  - DNS.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle

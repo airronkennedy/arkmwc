@@ -1,0 +1,108 @@
+---
+layout: default
+title: Home
+body_class: home
+description: "ARK Mental Wellness Center, Eugene, Oregon. Where the Water Meets the Stone. Education, advocacy, community support, research, and creative work."
+---
+<section class="hero" aria-labelledby="hero-h">
+  <div class="container hero-inner">
+    <h1 id="hero-h">ARK MENTAL WELLNESS CENTER</h1>
+    <p class="subhead">Where the Water Meets the Stone.</p>
+    <p class="support">Exploring the human experience. Strengthening human connection. Expanding the possibilities of collective wellness.</p>
+    <div class="cta-row">
+      <a class="btn btn--gold" href="{{ '/contact/' | relative_url }}">Connect</a>
+      <a class="btn btn--ghost" href="{{ '/partner/' | relative_url }}">Partner</a>
+      <a class="btn btn--ghost" href="{{ '/klit-news/' | relative_url }}">Read</a>
+    </div>
+  </div>
+  <!-- Original vector art: forested mountains, stone, and moving water. IMAGE SLOT: replace with a licensed Pacific Northwest photo if desired (see README). -->
+  <svg class="hero-art" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#477D96"/><stop offset="1" stop-color="#0B192C"/></linearGradient>
+      <linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f3a55"/><stop offset="1" stop-color="#13283f"/></linearGradient>
+    </defs>
+    <path d="M0 250 L120 170 L220 215 L340 120 L470 205 L600 140 L720 210 L860 95 L990 200 L1110 150 L1250 215 L1360 160 L1440 190 L1440 400 L0 400Z" fill="url(#far)"/>
+    <path d="M860 95 L835 120 L860 113 L885 122Z M340 120 L320 140 L342 134 L362 142Z" fill="#F5F0E6" opacity=".55"/>
+    <path d="M0 285 l30-40 l12 18 l18-34 l16 30 l14-22 l20 36 l22-44 l18 32 l16-20 l24 40 l20-38 l18 30 l22-46 l20 40 l16-24 l22 36 l20-30 l18 28 l24-42 l18 34 l20-26 l24 40 l18-32 l22 36 l20-44 l18 38 l16-22 l24 34 l20-36 l22 40 l18-28 l20 32 l24-44 l18 36 l20-24 l22 38 l20-34 l18 30 l24-40 l16 30 l22-36 l20 40 l18-28 l24 34 l20-44 l18 38 l22-26 l16 30 l24-38 l20 36 l18-30 l22 34 l20-42 l16 36 l24-26 l18 32 L1440 300 L1440 400 L0 400Z" fill="#28483E"/>
+    <rect y="310" width="1440" height="90" fill="url(#water)"/>
+    <path d="M0 322 q60 -8 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0" fill="none" stroke="#C5A059" stroke-width="1.2" opacity=".55"/>
+    <path d="M0 345 q80 -9 160 0 t160 0 t160 0 t160 0 t160 0 t160 0 t160 0 t160 0 t160 0" fill="none" stroke="#F5F0E6" stroke-width="1" opacity=".3"/>
+    <path d="M150 400 q14 -42 70 -48 q52 -4 70 30 q8 12 6 18Z M1090 400 q12 -34 62 -40 q56 -2 76 30 l4 10Z" fill="#252525" opacity=".85"/>
+    <path d="M160 396 q20 -36 64 -42 M1100 396 q16 -28 56 -34" fill="none" stroke="#C5A059" stroke-width="1" opacity=".5"/>
+  </svg>
+</section>
+
+<section class="section" aria-labelledby="intro-h">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow" style="color:var(--gold-dark)">Eugene, Oregon · Established 2016</p>
+      <h2 id="intro-h">A community resource, not a clinic.</h2>
+      <p>ARK Mental Wellness Center is an independent, community-level initiative. We work for individual, family, community, and global wellness through social work, advocacy, education, research, and creative work.</p>
+      <p>We are a resource center, an advocacy platform, a research library, an independent newsroom, and a creative space. <a href="{{ '/about/' | relative_url }}">Learn about ARK</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white" aria-labelledby="featured-h">
+  <div class="container">
+    <div class="grid grid--2">
+      <div>
+        <p class="eyebrow" style="color:var(--gold-dark)">Featured · KLIT News</p>
+        {% assign featured = site.posts | where: "featured", true | first %}
+        {% unless featured %}{% assign featured = site.posts | first %}{% endunless %}
+        {% if featured %}
+        <h2 id="featured-h" style="margin-top:0"><a href="{{ featured.url | relative_url }}" style="color:var(--navy)">{{ featured.title }}</a></h2>
+        <p class="form-note"><time datetime="{{ featured.date | date_to_xmlschema }}">{{ featured.date | date: "%B %-d, %Y" }}</time> · {{ featured.author }}</p>
+        <p>{{ featured.excerpt | strip_html | truncatewords: 45 }}</p>
+        <p><a href="{{ featured.url | relative_url }}">Read the story →</a></p>
+        {% else %}
+        <h2 id="featured-h">KLIT News</h2><p>Stories coming soon.</p>
+        {% endif %}
+      </div>
+      <div class="card">
+        <p class="meta">A message from the founder</p>
+        <p class="founder-quote" style="font-size:1.4rem">In social work we often say we meet people where they are. My mission is to help build the environments where people can move forward from there.</p>
+        <p>— Captain Anthony Ross Kennedy, MSW<br><span class="form-note">Capt., United States Army, Retired · Founder</span></p>
+        <p><a href="{{ '/founder/' | relative_url }}">Meet the Founder →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--navy" aria-labelledby="advocacy-h">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Latest advocacy update</p>
+      <h2 id="advocacy-h">Veterans and families come first.</h2>
+      <!-- DRAFT: confirm with Anthony — replace with the current advocacy update. -->
+      <p>ARK works on combat-related trauma, military disability retirement under Chapter 61, the Major Richard Star Act, caregiver support, veteran treatment courts, and records correction. Updates will be posted here as they happen.</p>
+      <p><a href="{{ '/veterans-and-families/' | relative_url }}">Veterans and Families →</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="resources-h">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="resources-h">Community resources</h2>
+      <p>Help is available now. You do not have to wait.</p>
+    </div>
+    <div class="grid grid--3">
+      <div class="card">
+        <p class="meta">Crisis</p>
+        <h3>988 Suicide &amp; Crisis Lifeline</h3>
+        <p>Call or text <a href="tel:988">988</a>. Veterans press 1. Free, confidential, 24/7.</p>
+      </div>
+      <div class="card">
+        <p class="meta">Veterans</p>
+        <h3>Veterans Crisis Line</h3>
+        <p>Dial 988 then press 1, text <a href="sms:838255">838255</a>, or chat at <a href="https://www.veteranscrisisline.net/">VeteransCrisisLine.net</a>.</p>
+      </div>
+      <div class="card">
+        <p class="meta">More help</p>
+        <h3>Resources and Crisis Help</h3>
+        <p>National lines for veterans, caregivers, families, and substance use support. <a href="{{ '/resources/' | relative_url }}">See all resources →</a></p>
+      </div>
+    </div>
+  </div>
+</section>

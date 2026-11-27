@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<header class="page-hero page-hero--forest">
+  <div class="container">
+    <p class="eyebrow">Coming in {{ page.phase_label | default: "Phase 2" }}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
+  </div>
+</header>
+<div class="container prose-wrap">
+  <article class="prose">
+    <p class="notice"><strong>This section is being built.</strong> The outline below shows what it will cover. Check back, or follow <a href="{{ '/klit-news/' | relative_url }}">KLIT News</a> for updates.</p>
+    {{ content }}
+    <p><a class="btn btn--outline" href="{{ '/' | relative_url }}">Back to Home</a></p>
+  </article>
+</div>

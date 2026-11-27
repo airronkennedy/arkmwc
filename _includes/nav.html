@@ -1,0 +1,9 @@
+<nav id="site-nav" class="site-nav" aria-label="Main">
+  <ul class="container">
+    {% for item in site.data.navigation %}
+    <li class="phase-{{ item.phase }}">
+      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}{% if item.phase > 1 %} <span class="soon">Soon</span>{% endif %}</a>
+    </li>
+    {% endfor %}
+  </ul>
+</nav>

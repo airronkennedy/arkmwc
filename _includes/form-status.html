@@ -1,0 +1,4 @@
+{% if site.formspree_id == "" %}
+<!-- TODO: set formspree_id in _config.yml to turn this form on. -->
+<p class="notice notice--warn" role="note"><strong>This form is not connected yet.</strong> {% if site.contact_email != "" %}For now, email <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.{% else %}A contact email will be posted here soon. Until then, reach out on <a href="{{ site.social.instagram }}" rel="noopener">Instagram</a>.{% endif %}</p>
+{% endif %}

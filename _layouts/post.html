@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="page-hero page-hero--klit">
+    <div class="container">
+      <p class="eyebrow"><a href="{{ '/klit-news/' | relative_url }}">KLIT News</a>{% if page.categories.size > 0 %} · {{ page.categories | join: " · " }}{% endif %}</p>
+      <h1>{{ page.title }}</h1>
+      <p class="post-meta">
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+        · By {{ page.author }}
+        {% if page.label %}<span class="label label--{{ page.label | slugify }}">{{ page.label }}</span>{% endif %}
+      </p>
+    </div>
+  </header>
+  <div class="container prose-wrap">
+    <div class="prose">
+      {{ content }}
+      {% if page.sources %}
+      <section class="sources" aria-labelledby="sources-h">
+        <h2 id="sources-h">Sources</h2>
+        <ol>{% for s in page.sources %}<li>{% if s.url %}<a href="{{ s.url }}">{{ s.title }}</a>{% else %}{{ s.title }}{% endif %}</li>{% endfor %}</ol>
+      </section>
+      {% endif %}
+      {% include share.html %}
+      <p><a href="{{ '/klit-news/' | relative_url }}">← All KLIT News</a></p>
+    </div>
+  </div>
+</article>

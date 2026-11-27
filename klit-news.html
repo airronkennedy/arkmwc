@@ -1,0 +1,56 @@
+---
+layout: default
+title: KLIT News
+permalink: /klit-news/
+description: "KLIT News, the publishing division of ARK Mental Wellness Center. Knowledge. Light. Integrity. Truth."
+---
+<header class="page-hero page-hero--klit klit-mast">
+  <div class="container">
+    <p class="klit-words">Knowledge · Light · Integrity · Truth</p>
+    <h1>KLIT News</h1>
+    <p class="lede">The independent publishing division of ARK Mental Wellness Center.</p>
+  </div>
+</header>
+
+<div class="container prose-wrap">
+  <div class="callout" role="note">
+    <h2 style="font-size:1.4rem">Our standard</h2>
+    <p>Verified empirical claims are kept strictly separate from interpretive and symbolic analysis. Every story is dated, credited, and sourced. Pieces carry a label: <span class="label label--verified-fact">Verified Fact</span> <span class="label label--emerging-hypothesis">Emerging Hypothesis</span> <span class="label label--historical-tradition">Historical Tradition</span> <span class="label label--personal-experience">Personal Experience</span> <span class="label label--interpretation">Interpretation</span></p>
+  </div>
+
+  <h2 id="archive-h">Archive</h2>
+  <div class="klit-tools">
+    <label for="klit-search" class="sr-only">Search stories</label>
+    <input id="klit-search" type="search" placeholder="Search stories" autocomplete="off">
+    <span id="klit-count" class="form-note" aria-live="polite"></span>
+  </div>
+  {% assign klit_cats = "Investigative Reporting,UAP and Disclosure,Military and Veteran Affairs,Government Transparency,Science,History,Geopolitics,Environment,Community,Opinion,Creative Work,Satire" | split: "," %}
+  <div class="chips" role="group" aria-label="Filter by category">
+    <button type="button" class="chip" data-cat="all" aria-pressed="true">All</button>
+    {% for c in klit_cats %}<button type="button" class="chip" data-cat="{{ c | slugify }}" aria-pressed="false">{{ c }}</button>
+    {% endfor %}
+  </div>
+
+  <ul class="post-list" data-post-list aria-labelledby="archive-h">
+    {% for post in site.posts %}
+    <li class="card" data-post data-cats="{% for c in post.categories %}{{ c | slugify }} {% endfor %}">
+      <p class="meta">{{ post.categories | join: " · " }}{% if post.label %} <span class="label label--{{ post.label | slugify }}">{{ post.label }}</span>{% endif %}</p>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      <p class="form-note"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time> · {{ post.author }}</p>
+      <p>{{ post.excerpt | strip_html | truncatewords: 40 }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+
+  <section aria-labelledby="follow-h" class="section" style="padding-bottom:0">
+    <h2 id="follow-h">Follow KLIT News</h2>
+    <p>
+      <a href="{{ '/klit-news/feed.xml' | relative_url }}">RSS feed</a>
+      {% if site.social.substack != "" %} · <a href="{{ site.social.substack }}" rel="noopener">Substack</a>{% endif %}
+      {% if site.social.tiktok != "" %} · <a href="{{ site.social.tiktok }}" rel="noopener">TikTok</a>{% endif %}
+      · <a href="{{ site.social.instagram }}" rel="noopener">Instagram</a>
+    </p>
+    <!-- TODO: Substack and TikTok links (set in _config.yml). Newsletter signup: embed the Substack subscribe form here once the Substack URL is confirmed. -->
+    <p class="form-note">Newsletter signup is coming soon.</p>
+  </section>
+</div>
