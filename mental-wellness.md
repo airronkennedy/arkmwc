@@ -14,7 +14,10 @@ description: "Mental Wellness — ARK Mental Wellness Center. Strengths-based, t
 - Grief, loss, and ambiguous loss
 - Caregiver support
 - Relationships and connection
-
-<!-- DRAFT: confirm with Anthony — remaining Mental Wellness topics from the full brief. -->
+- Neurodiversity
+- Resilience and meaning-making
+- Spiritual and existential wellness
+- Institutional betrayal and moral injury
+- Social determinants of mental health
 
 This is education, not clinical care. ARK does not provide licensed clinical treatment, diagnosis, or therapy.

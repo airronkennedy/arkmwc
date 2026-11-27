@@ -1,6 +1,6 @@
 # Pointing arkmwc.com at GitHub Pages
 
-Do this only after the preview at https://airronkennedy.com/arkmwc/ is approved. The domain stays on Universe until then.
+Cutover started Nov 27, 2026. DNS is managed in Universe (DNSimple): apex ALIAS → `airronkennedy.github.io` (equivalent to the A/AAAA records below), `www` CNAME → `airronkennedy.github.io`.
 
 Current records (archived Nov 27, 2026): apex A → 66.33.60.34 and 66.33.60.194 (Universe/Vercel); `www` CNAME → `univer.se`. No MX, SPF, DKIM, or DMARC records exist, so no email will break. If any MX or TXT records are added before the switch, keep them as they are.
 

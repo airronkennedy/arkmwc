@@ -4,8 +4,7 @@
 
 Phase 1 of the ARK Mental Wellness Center website. A Jekyll site hosted free on GitHub Pages.
 
-- **Preview:** https://airronkennedy.com/arkmwc/ (airronkennedy.github.io/arkmwc/ redirects here)
-- **Future home:** https://arkmwc.com (see [DNS.md](DNS.md))
+- **Live:** https://arkmwc.com (DNS setup in [DNS.md](DNS.md))
 
 ## What's here
 
@@ -78,7 +77,7 @@ Until both are set, forms show a "not connected yet" notice and do not submit.
 
 ```bash
 bundle install
-bundle exec jekyll serve   # http://localhost:4000/arkmwc/
+bundle exec jekyll serve   # http://localhost:4000/
 ```
 
 ## Letting Anthony edit alone (CMS options)
@@ -93,9 +92,9 @@ Backups: every change is a Git commit, so full history is kept automatically. Ad
 
 Later phases (search across the whole site, Digital Library, newsletter, multilingual) are planned with static-friendly tools: Pagefind or Lunr for search, Substack embed for the newsletter, Jekyll `lang` folders for translations.
 
-## Moving to arkmwc.com
+## Custom domain (arkmwc.com)
 
-See [DNS.md](DNS.md). When the domain is live: set `url: "https://arkmwc.com"` and `baseurl: ""` in `_config.yml`, and add a `CNAME` file containing `arkmwc.com`.
+Done. `_config.yml` uses `url: "https://arkmwc.com"` and `baseurl: ""`, and the `CNAME` file contains `arkmwc.com`. Do not delete the `CNAME` file. See [DNS.md](DNS.md).
 
 ---
 

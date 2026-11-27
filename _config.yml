@@ -8,14 +8,11 @@ description: >-
 lang: en-US
 locale: en_US
 
-# PREVIEW (project site): https://airronkennedy.com/arkmwc/
-# (airronkennedy.github.io/arkmwc/ redirects there because the user site has a custom domain)
-url: "https://airronkennedy.com"
-baseurl: "/arkmwc"
-# CUSTOM DOMAIN: once arkmwc.com DNS points at GitHub Pages, change to:
-#   url: "https://arkmwc.com"
-#   baseurl: ""
-# and add a CNAME file containing: arkmwc.com   (see README.md)
+# Live on the custom domain arkmwc.com (CNAME file at repo root).
+url: "https://arkmwc.com"
+baseurl: ""
+# To preview as a project site without the domain, use url "https://airronkennedy.com"
+# and baseurl "/arkmwc", and remove the CNAME file.
 
 author:
   name: Anthony Ross Kennedy
