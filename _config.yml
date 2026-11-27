@@ -61,6 +61,7 @@ defaults:
   - scope: { path: "" }
     values:
       layout: page
+      image: /assets/img/og-image.jpg
 
 exclude:
   - README.md
