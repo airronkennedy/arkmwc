@@ -8,8 +8,9 @@ description: >-
 lang: en-US
 locale: en_US
 
-# PREVIEW (project site): https://airronkennedy.github.io/arkmwc/
-url: "https://airronkennedy.github.io"
+# PREVIEW (project site): https://airronkennedy.com/arkmwc/
+# (airronkennedy.github.io/arkmwc/ redirects there because the user site has a custom domain)
+url: "https://airronkennedy.com"
 baseurl: "/arkmwc"
 # CUSTOM DOMAIN: once arkmwc.com DNS points at GitHub Pages, change to:
 #   url: "https://arkmwc.com"

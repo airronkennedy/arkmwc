@@ -4,7 +4,7 @@
 
 Phase 1 of the ARK Mental Wellness Center website. A Jekyll site hosted free on GitHub Pages.
 
-- **Preview:** https://airronkennedy.github.io/arkmwc/
+- **Preview:** https://airronkennedy.com/arkmwc/ (airronkennedy.github.io/arkmwc/ redirects here)
 - **Future home:** https://arkmwc.com (see [DNS.md](DNS.md))
 
 ## What's here
