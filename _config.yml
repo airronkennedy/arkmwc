@@ -9,14 +9,14 @@ lang: en-US
 locale: en_US
 
 # Live on the custom domain arkmwc.com (CNAME file at repo root).
-url: "https://airronkennedy.github.io"
+url: "https://airronkennedy.com"
 baseurl: "/arkmwc"
 # To preview as a project site without the domain, use url "https://airronkennedy.com"
 # and baseurl "/arkmwc", and remove the CNAME file.
 
 author:
   name: Anthony Ross Kennedy
-  url: "https://airronkennedy.github.io"
+  url: "https://airronkennedy.com"
 
 # --- Contact + forms -------------------------------------------------------
 # TODO: Anthony to confirm a public contact email. Leave blank until confirmed;
