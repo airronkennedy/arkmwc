@@ -2,12 +2,13 @@
 # phase: 1 = live now; 2 = coming soon (stub page)
 - { title: "Home", url: "/" , phase: 1 }
 - { title: "About ARK", url: "/about/", phase: 1 }
+- { title: "Origins, Observations and Evolution", url: "/origins/", phase: 1 }
 - { title: "Meet the Founder", url: "/founder/", phase: 1 }
 - { title: "Veterans and Families", url: "/veterans-and-families/", phase: 1 }
 - { title: "Mental Wellness", url: "/mental-wellness/", phase: 2 }
 - { title: "Resilience Story", url: "/resilience-story/", phase: 1 }
 - { title: "The ARK Convergence Model", url: "/convergence-model/", phase: 2 }
-- { title: "Consciousness and Human Experience", url: "/consciousness/", phase: 2 }
+- { title: "Spirituality, Consciousness and Human Experience", url: "/consciousness/", phase: 2 }
 - { title: "Science and Research", url: "/science-and-research/", phase: 2 }
 - { title: "KLIT News", url: "/klit-news/", phase: 1 }
 - { title: "Arts and Literature", url: "/arts-and-literature/", phase: 2 }

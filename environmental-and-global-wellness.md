@@ -10,3 +10,5 @@ description: "Environmental and Global Wellness — ARK Mental Wellness Center. 
 ## What this section will cover
 
 Water conservation, sustainable energy, transportation infrastructure, humanitarian issues, global social work, and the link between peaceful societies and collective wellness.
+
+It will also explore humanity's relationship with Earth, water, and the cosmos, and how emerging knowledge about the unknown may shape the way people navigate ecological and social uncertainty.

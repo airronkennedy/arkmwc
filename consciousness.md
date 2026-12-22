@@ -1,11 +1,15 @@
 ---
 layout: coming-soon
-title: "Consciousness and Human Experience"
+title: "Spirituality, Consciousness and Human Experience"
 permalink: /consciousness/
 lede: "Open, but scientifically responsible."
 phase_label: "Phase 2"
-description: "Consciousness and Human Experience — ARK Mental Wellness Center. Open, but scientifically responsible."
+description: "Spirituality, Consciousness and Human Experience — ARK Mental Wellness Center. Open, but scientifically responsible."
 ---
+
+## Spirituality and consciousness at the center
+
+Spirituality and consciousness are not a side topic for ARK. Their intersection informs the overarching framework of this macro-level practice, alongside science and contextual interpretation.
 
 ## What this section will cover
 
@@ -14,6 +18,38 @@ Consciousness research, near-death experiences, UAP, anomalous human experiences
 Every piece will carry a label: <span class="label label--verified-fact">Verified Fact</span> <span class="label label--emerging-hypothesis">Emerging Hypothesis</span> <span class="label label--historical-tradition">Historical Tradition</span> <span class="label label--personal-experience">Personal Experience</span> <span class="label label--interpretation">Interpretation</span>
 
 Exploration without ridicule, sensationalism, or unsupported conclusions.
+
+## Five pillars
+
+<div class="grid grid--2 pillars" markdown="1">
+<div class="card" markdown="1">
+<p class="meta">01</p>
+### Comparative mythology and spirituality
+Exploring recurring archetypes, sacred narratives, celestial beings, water symbolism, and cosmological traditions across civilizations.
+</div>
+<div class="card" markdown="1">
+<p class="meta">02</p>
+### Consciousness and human experience
+Examining perception, extraordinary experiences, near-death experiences, spirituality, and psychological integration.
+</div>
+<div class="card" markdown="1">
+<p class="meta">03</p>
+### Anomalous phenomena and scientific inquiry
+Examining UAP, atmospheric and aquatic mysteries, emerging research, and the limits of current knowledge.
+</div>
+<div class="card" markdown="1">
+<p class="meta">04</p>
+### Contextual translation and interpretation
+Examining how language, culture, historical circumstances, and institutional frameworks influence what humanity perceives, records, and believes.
+</div>
+<div class="card" markdown="1">
+<p class="meta">05</p>
+### Collective mental wellness and societal transformation
+Preparing communities to navigate technological acceleration, uncertainty, paradigm shifts, and changes in collective understanding.
+</div>
+</div>
+
+See where this inquiry began: [Origins, Observations and Evolution]({{ '/origins/' | relative_url }}).
 
 ## From the founder <span class="label label--interpretation">Interpretation</span>
 

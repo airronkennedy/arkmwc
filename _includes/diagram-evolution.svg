@@ -1,0 +1,40 @@
+<figure class="diagram diagram--dark">
+  <svg viewBox="0 0 340 380" role="img" aria-labelledby="evo-title evo-desc" focusable="false">
+    <title id="evo-title">From the 2019 Great Paradigm Shift to the ARK Convergence</title>
+    <desc id="evo-desc">Top: the 2019 diagram, Technology Advances interlocking with Mental Health and Psychedelic Revolution, overlap Humans and Disclosure of Unknowns. An arrow labeled Evolution points down to two interlocking circles: Science (technology, UAP, empirical inquiry) and Spirituality (consciousness, mythology, human experience), with Contextual Interpretation and Human Meaning in the overlap.</desc>
+    <text x="170" y="18" text-anchor="middle" font-size="12" font-weight="700" letter-spacing=".06em" fill="#C5A059">2019 · THE GREAT PARADIGM SHIFT</text>
+    <circle cx="125" cy="94" r="65" fill="#477D96" fill-opacity=".28" stroke="#8fb6c8"/>
+    <circle cx="215" cy="94" r="65" fill="#C5A059" fill-opacity=".2" stroke="#C5A059"/>
+    <g text-anchor="middle" font-size="9.5" fill="#F5F0E6" font-weight="600">
+      <text x="103" y="90">Technology</text>
+      <text x="103" y="102">Advances</text>
+      <text x="237" y="84">Mental Health</text>
+      <text x="237" y="96">&amp; Psychedelic</text>
+      <text x="237" y="108">Revolution</text>
+      <text x="170" y="80" font-size="8">Humans &amp;</text>
+      <text x="170" y="91" font-size="8">Disclosure</text>
+      <text x="170" y="102" font-size="8">of</text>
+      <text x="170" y="113" font-size="8">Unknowns</text>
+    </g>
+    <path d="M170 163 V191 M170 191 L165 184 M170 191 L175 184" fill="none" stroke="#F5F0E6" stroke-width="1.2"/>
+    <text x="183" y="181" font-size="9" font-style="italic" fill="#F5F0E6">Evolution</text>
+    <text x="170" y="213" text-anchor="middle" font-size="12" font-weight="700" letter-spacing=".06em" fill="#C5A059">THE ARK CONVERGENCE</text>
+    <circle cx="118" cy="292" r="70" fill="#477D96" fill-opacity=".28" stroke="#8fb6c8"/>
+    <circle cx="222" cy="292" r="70" fill="#C5A059" fill-opacity=".2" stroke="#C5A059"/>
+    <g text-anchor="middle" font-size="10" fill="#F5F0E6">
+      <text x="98" y="272" font-weight="700" letter-spacing=".06em">SCIENCE</text>
+      <text x="98" y="286">Technology</text>
+      <text x="98" y="299">UAP</text>
+      <text x="98" y="312">Empirical inquiry</text>
+      <text x="242" y="272" font-weight="700" letter-spacing=".06em">SPIRITUALITY</text>
+      <text x="242" y="286">Consciousness</text>
+      <text x="242" y="299">Mythology</text>
+      <text x="242" y="312">Human experience</text>
+      <text x="170" y="276" font-size="7.5" font-weight="700">Contextual</text>
+      <text x="170" y="287" font-size="7.5" font-weight="700">Interpretation</text>
+      <text x="170" y="301" font-size="8">Human</text>
+      <text x="170" y="312" font-size="8">Meaning</text>
+    </g>
+  </svg>
+  <figcaption>The original two circles remain the visual foundation. Below, a proposed evolution toward the ARK Convergence Model, with contextual interpretation where science and spirituality meet. The lower diagram is a proposal in development, not a final model.</figcaption>
+</figure>

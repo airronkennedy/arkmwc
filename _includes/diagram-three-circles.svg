@@ -1,0 +1,30 @@
+<figure class="diagram diagram--dark">
+  <svg viewBox="0 0 340 330" role="img" aria-labelledby="three-title three-desc" focusable="false">
+    <title id="three-title">Spirituality, Consciousness, and Science meet at ARK Integration</title>
+    <desc id="three-desc">Three overlapping circles: Spirituality (mythology and sacred traditions), Consciousness (human experience, perception, and meaning), and Science (UAP, technology, and empirical inquiry). The overlaps are labeled Archetypes, Cosmology, and Epistemology, and the center reads ARK Integration.</desc>
+    <circle cx="170" cy="133" r="99" fill="#C5A059" fill-opacity=".16" stroke="#C5A059" stroke-width="1.2"/>
+    <circle cx="116" cy="218" r="99" fill="#7fc4c8" fill-opacity=".14" stroke="#7fc4c8" stroke-width="1.2"/>
+    <circle cx="224" cy="218" r="99" fill="#8ea2c4" fill-opacity=".16" stroke="#8ea2c4" stroke-width="1.2"/>
+    <g text-anchor="middle" fill="#F5F0E6" font-weight="700" font-size="12.5" letter-spacing=".06em">
+      <text x="170" y="76">SPIRITUALITY</text>
+      <text x="80" y="250">CONSCIOUSNESS</text>
+      <text x="262" y="250">SCIENCE</text>
+    </g>
+    <g text-anchor="middle" fill="#F5F0E6" font-size="9.5" opacity=".9">
+      <text x="170" y="93">Mythology · Sacred traditions</text>
+      <text x="80" y="266">Human experience</text>
+      <text x="80" y="278">Perception · Meaning</text>
+      <text x="262" y="266">UAP · Technology</text>
+      <text x="262" y="278">Empirical inquiry</text>
+    </g>
+    <g text-anchor="middle" fill="#C5A059" font-size="10" font-style="italic">
+      <text x="106" y="160">Archetypes</text>
+      <text x="234" y="160">Cosmology</text>
+      <text x="170" y="262">Epistemology</text>
+    </g>
+    <circle cx="170" cy="190" r="34" fill="#0B192C" stroke="#C5A059" stroke-width="1.5"/>
+    <text x="170" y="188" font-size="19" font-weight="700" fill="#F5F0E6" text-anchor="middle">ARK</text>
+    <text x="170" y="202" font-size="8" letter-spacing=".1em" fill="#C5A059" text-anchor="middle">INTEGRATION</text>
+  </svg>
+  <figcaption>An interdisciplinary framework for collective meaning-making.</figcaption>
+</figure>

@@ -1,0 +1,33 @@
+<figure class="diagram diagram--light">
+  <svg viewBox="0 0 340 340" role="img" aria-labelledby="ctx-title ctx-desc" focusable="false">
+    <title id="ctx-title">ARK contextual interpretation connects six fields of inquiry</title>
+    <desc id="ctx-desc">A central circle, ARK Contextual Interpretation and collective meaning, connects to six surrounding fields: Ancient Mythology, Spirituality and Religion, Science and UAP, Psychology and Experience, Technology and Society, and Ecology and Humanity. Beneath is the goal: Positive Planned Social Change.</desc>
+    <circle cx="170" cy="166" r="135" fill="none" stroke="#C5A059" stroke-width="1.2" stroke-dasharray="4 5"/>
+    <circle cx="170" cy="166" r="105" fill="#477D96" fill-opacity=".07" stroke="#477D96" stroke-width=".7"/>
+    <g stroke="#C5A059" stroke-width="1.2">
+      <path d="M170 166 L170 46"/><path d="M170 166 L64 105"/><path d="M170 166 L276 105"/>
+      <path d="M170 166 L64 228"/><path d="M170 166 L276 228"/><path d="M170 166 L170 286"/>
+    </g>
+    <g text-anchor="middle">
+      <rect x="121" y="25" width="98" height="42" rx="8" fill="#0B192C" stroke="#C5A059"/>
+      <text x="170" y="44" font-size="11" fill="#F5F0E6" font-weight="600">Ancient</text><text x="170" y="58" font-size="10" fill="#9fd0d3">Mythology</text>
+      <rect x="15" y="84" width="98" height="42" rx="8" fill="#0B192C" stroke="#C5A059"/>
+      <text x="64" y="103" font-size="11" fill="#F5F0E6" font-weight="600">Spirituality</text><text x="64" y="117" font-size="10" fill="#9fd0d3">&amp; Religion</text>
+      <rect x="227" y="84" width="98" height="42" rx="8" fill="#0B192C" stroke="#C5A059"/>
+      <text x="276" y="103" font-size="11" fill="#F5F0E6" font-weight="600">Science</text><text x="276" y="117" font-size="10" fill="#9fd0d3">&amp; UAP</text>
+      <rect x="15" y="207" width="98" height="42" rx="8" fill="#0B192C" stroke="#C5A059"/>
+      <text x="64" y="226" font-size="11" fill="#F5F0E6" font-weight="600">Psychology</text><text x="64" y="240" font-size="10" fill="#9fd0d3">&amp; Experience</text>
+      <rect x="227" y="207" width="98" height="42" rx="8" fill="#0B192C" stroke="#C5A059"/>
+      <text x="276" y="226" font-size="11" fill="#F5F0E6" font-weight="600">Technology</text><text x="276" y="240" font-size="10" fill="#9fd0d3">&amp; Society</text>
+      <rect x="121" y="265" width="98" height="42" rx="8" fill="#0B192C" stroke="#C5A059"/>
+      <text x="170" y="284" font-size="11" fill="#F5F0E6" font-weight="600">Ecology</text><text x="170" y="298" font-size="10" fill="#9fd0d3">&amp; Humanity</text>
+    </g>
+    <circle cx="170" cy="166" r="59" fill="#0B192C" stroke="#C5A059" stroke-width="1.5"/>
+    <text x="170" y="145" fill="#C5A059" text-anchor="middle" font-size="17" font-weight="700">ARK</text>
+    <text x="170" y="163" fill="#F5F0E6" text-anchor="middle" font-size="10.5" font-weight="700">CONTEXTUAL</text>
+    <text x="170" y="177" fill="#F5F0E6" text-anchor="middle" font-size="10.5" font-weight="700">INTERPRETATION</text>
+    <text x="170" y="194" fill="#9fd0d3" text-anchor="middle" font-size="9">Collective meaning</text>
+    <text x="170" y="329" fill="#0B192C" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing=".05em">POSITIVE PLANNED SOCIAL CHANGE</text>
+  </svg>
+  <figcaption>A proposed conceptual extension of the ARK Convergence Model, in development.</figcaption>
+</figure>

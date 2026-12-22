@@ -37,6 +37,10 @@ In social work we often say we meet people where they are. My mission is to help
 
 I hold no clinical licenses. ARK Mental Wellness Center does not provide licensed clinical treatment, diagnosis, or therapy. My work is education, advocacy, and community support.
 
+## A macro-level practice
+
+My macro-level social work practice explores the intersection of spirituality, consciousness, science, and contextual interpretation. It grew out of *The Great Paradigm Shift*, which I published on August 12, 2019. See [Origins, Observations and Evolution]({{ '/origins/' | relative_url }}).
+
 ## Why ARK
 
 <!-- DRAFT: confirm with Anthony -->

@@ -208,3 +208,38 @@ legend { font-weight: 700; color: var(--navy); padding: 0 .3rem; }
 .logo-figure { margin: 0 0 1.5rem; max-width: 15rem; }
 .logo-figure img { display: block; border-radius: 50%; border: 2px solid var(--gold); }
 .logo-figure figcaption { font-size: .85rem; color: #4a4a4a; margin-top: .4rem; }
+
+/* --- Vision update (Dec 2026): origins, diagrams, timeline, checklist --- */
+.hero .hero-theme { margin: -1rem auto 2rem; font-size: .85rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+.vision-wrap { display: grid; gap: 2rem; align-items: center; padding-top: 0; padding-bottom: 0; }
+.vision-wrap .prose { max-width: var(--prose); }
+.split { display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 56rem) { .vision-wrap { grid-template-columns: 1.25fr 1fr; } .split { grid-template-columns: 1.15fr 1fr; } }
+.statement { font-family: var(--serif); font-size: clamp(1.35rem, 3.2vw, 1.75rem); font-weight: 700; color: var(--navy); }
+.section--navy .statement { color: var(--gold); }
+.sig { font-size: .98rem; color: #3d3d3d; }
+.pillars .card .meta { color: var(--gold-dark); font-family: var(--serif); font-size: 1.3rem; letter-spacing: .04em; }
+.pillars-more { margin-top: 1.5rem; }
+.diagram { margin: 1.5rem 0; padding: 1.1rem 1rem 1rem; border-radius: var(--radius); }
+.diagram svg { display: block; width: 100%; height: auto; max-width: 30rem; margin: 0 auto; font-family: var(--sans); }
+.diagram figcaption { margin-top: .8rem; font-size: .88rem; line-height: 1.45; text-align: center; }
+.diagram--dark { background: var(--navy); color: var(--ivory); border: 1px solid rgba(197,160,89,.45); }
+.diagram--dark figcaption { color: rgba(245,240,230,.82); }
+.diagram--light { background: #fff; border: 1px solid rgba(11,25,44,.12); border-top: 3px solid var(--gold); }
+.diagram--light figcaption { color: #4a4a4a; }
+.diagram-meta { margin: 0 0 .4rem; text-align: center; font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+.diagram-meta span { display: block; letter-spacing: .04em; text-transform: none; font-weight: 400; color: rgba(245,240,230,.8); }
+.section--navy .diagram--dark { background: rgba(0,0,0,.18); }
+.timeline { list-style: none; padding: 0 0 0 1.4rem; margin: 1.5rem 0; border-left: 2px solid var(--gold); }
+.timeline li { position: relative; padding: 0 0 1.2rem 1rem; }
+.timeline li::before { content: ""; position: absolute; left: calc(-1.4rem - 7px); top: .4rem; width: 12px; height: 12px; border-radius: 50%; background: var(--ivory); border: 2px solid var(--water); }
+.timeline li.is-anchor::before { background: var(--gold); border-color: var(--gold); box-shadow: 0 0 0 4px rgba(197,160,89,.25); }
+.timeline .when { font-weight: 700; color: var(--navy); margin-bottom: .2rem; }
+.timeline li p:last-child { margin-bottom: 0; }
+.timeline .label { margin-left: .25rem; }
+.label--pending { background: #fff; color: #5a431a; border: 1px dashed #9a7a36; }
+.archive-checklist { list-style: none; padding: 0; margin: 1.25rem 0; display: grid; gap: .5rem; }
+.archive-checklist li { display: flex; gap: .75rem; align-items: flex-start; background: #fff; border: 1px solid rgba(11,25,44,.1); border-radius: var(--radius); padding: .65rem .9rem; }
+.archive-checklist .box { flex: 0 0 1.35rem; width: 1.35rem; height: 1.35rem; margin-top: .15rem; border: 2px solid var(--water); border-radius: 3px; display: inline-flex; align-items: center; justify-content: center; font-size: .95rem; font-weight: 700; color: #fff; }
+.archive-checklist li.is-done .box { background: var(--forest); border-color: var(--forest); }
+.archive-checklist .status { display: block; font-size: .85rem; color: var(--forest); font-weight: 600; }
