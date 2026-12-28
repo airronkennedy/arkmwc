@@ -243,3 +243,29 @@ legend { font-weight: 700; color: var(--navy); padding: 0 .3rem; }
 .archive-checklist .box { flex: 0 0 1.35rem; width: 1.35rem; height: 1.35rem; margin-top: .15rem; border: 2px solid var(--water); border-radius: 3px; display: inline-flex; align-items: center; justify-content: center; font-size: .95rem; font-weight: 700; color: #fff; }
 .archive-checklist li.is-done .box { background: var(--forest); border-color: var(--forest); }
 .archive-checklist .status { display: block; font-size: .85rem; color: var(--forest); font-weight: 600; }
+
+/* --- A Promise Kept (Dec 28, 2026) --- */
+.promise-banner { background: #121D30; color: #F6F1E8; padding: 3rem 0; border-bottom: 3px solid var(--gold); text-align: center; }
+.promise-banner h2 { color: #F6F1E8; margin: 0 0 .6rem; font-size: clamp(2rem, 6vw, 3.2rem); text-transform: uppercase; letter-spacing: .03em; }
+.promise-banner h2 span { display: inline-block; }
+.promise-banner h2 .aqua { color: #85CED1; }
+.promise-banner .promise-sub { font-family: var(--serif); font-style: italic; font-size: 1.3rem; color: #F6F1E8; }
+.promise-banner p { max-width: 46rem; margin-left: auto; margin-right: auto; }
+.promise-quote { font-family: var(--serif); font-size: clamp(1.3rem, 3vw, 1.7rem); color: var(--gold); font-weight: 700; }
+.stat-row { display: grid; grid-template-columns: 1fr; gap: .75rem; margin: 1.5rem auto; max-width: 46rem; }
+@media (min-width: 40rem) { .stat-row { grid-template-columns: repeat(3, 1fr); } }
+.stat-row > div { border: 1px solid rgba(197,160,89,.5); border-radius: var(--radius); padding: .9rem .6rem; text-align: center; }
+.stat-num { display: block; font-family: var(--serif); font-size: 2.1rem; font-weight: 700; color: var(--gold); line-height: 1.1; }
+.stat-label { display: block; font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; margin-top: .25rem; }
+.prose .stat-row > div { background: #121D30; color: #F6F1E8; }
+.article-kicker { font-family: var(--serif); font-size: 1.35rem; font-style: italic; color: var(--navy); }
+.byline { font-size: .95rem; color: #4a4a4a; }
+.prose blockquote.pull-quote { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 700; border-left-width: 5px; }
+.closing-visual { background: #121D30; color: #F6F1E8; text-align: center; padding: 2.5rem 1.25rem; border-radius: 10px; margin: 2.5rem 0 0; border-top: 2px solid var(--gold); border-bottom: 2px solid var(--gold); }
+.closing-visual p { margin: 0 0 .6rem; }
+.closing-brand { font-size: .8rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+.closing-line { font-family: var(--serif); font-size: clamp(1.6rem, 4.5vw, 2.3rem); font-weight: 700; line-height: 1.2; }
+.closing-line--aqua { color: #85CED1; }
+.closing-years { letter-spacing: .12em; margin-top: 1rem !important; }
+.closing-next { font-family: var(--serif); font-size: 1.6rem; font-weight: 700; color: var(--gold); text-transform: uppercase; }
+.closing-tag { color: #85CED1; }

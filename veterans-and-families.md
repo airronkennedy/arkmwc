@@ -22,8 +22,11 @@ Chapter 61 of Title 10, U.S. Code governs retirement or separation for physical 
 
 ## The Major Richard Star Act
 
-The Major Richard Star Act is proposed federal legislation. It would let combat-injured veterans who were medically retired with fewer than 20 years of service receive both their military retired pay and their VA disability compensation, without the current offset. ARK tracks the bill and supports it.
-<!-- DRAFT: confirm with Anthony — add current bill numbers and status when updating. -->
+On December 28, 2026, H.R. 9237, the Major Richard Star Take Care of America's Veterans Act, was signed into law. It allows concurrent receipt of disability compensation and military retired pay for certain retirees with a combat-related disability, ending the offset that reduced military retired pay for combat-injured veterans who were medically retired and also received VA disability compensation.
+
+Read the founder's account of this milestone: [A Promise Kept. A Purpose Fulfilled.]({{ '/a-promise-kept/' | relative_url }})
+
+Sources: [White House signing statement](https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law/) · [Congress.gov bill record](https://www.congress.gov/bill/119th-congress/house-bill/9237)
 
 ## Family caregiver support
 
